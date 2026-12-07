@@ -3,17 +3,18 @@ CREATE DATABASE IF NOT EXISTS task_event_manager
 
 USE task_event_manager;
 
-CREATE TABLE IF NOT EXISTS tasks_events (
-    id INT UNSIGNED AUTO_INCREMENT PRIMARY KEY,
-    title VARCHAR(100) NOT NULL,
-    category VARCHAR(30) NOT NULL,
-    event_date DATE NOT NULL,
-    event_time TIME NULL,
-    location VARCHAR(100) NULL,
-    priority ENUM('Low', 'Medium', 'High') NOT NULL DEFAULT 'Medium',
-    description VARCHAR(500) NULL,
-    status ENUM('Pending', 'In Progress', 'Completed') NOT NULL DEFAULT 'Pending',
-    created_at TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP
+CREATE TABLE tasks_events (
+  id          INT UNSIGNED NOT NULL AUTO_INCREMENT,
+  title       VARCHAR(100) NOT NULL,
+  category    ENUM('Task','Event','Meeting','Deadline') NOT NULL DEFAULT 'Task',
+  event_date  DATE NOT NULL,
+  event_time  TIME NULL,
+  location    VARCHAR(100) NULL,
+  priority    ENUM('Low','Medium','High') NOT NULL DEFAULT 'Medium',
+  description TEXT NULL,
+  status      ENUM('Pending','In Progress','Completed') NOT NULL DEFAULT 'Pending',
+  created_at  TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP,
+  PRIMARY KEY (id)
 ) ENGINE=InnoDB;
 
 INSERT INTO tasks_events
