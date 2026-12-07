@@ -1,8 +1,6 @@
 <?php
 $pageTitle = $pageTitle ?? 'Task & Event Manager';
-$active    = $active ?? 'index';
-
-// One-time flash message (success/danger) shown on any page
+$active = $active ?? 'index';
 $flash = $_SESSION['flash'] ?? null;
 unset($_SESSION['flash']);
 ?>
@@ -16,12 +14,12 @@ unset($_SESSION['flash']);
     <link href="assets/css/style.css" rel="stylesheet">
 </head>
 <body>
-<nav class="navbar navbar-expand-sm navbar-dark app-nav">
-    <div class="container">
-        <a class="navbar-brand fw-semibold" href="index.php">📅 Task &amp; Event Manager</a>
-        <div class="navbar-nav ms-auto flex-row gap-3">
-            <a class="nav-link <?= $active === 'index' ? 'active' : '' ?>" href="index.php">Records</a>
-            <a class="nav-link <?= $active === 'create' ? 'active' : '' ?>" href="create.php">Add New</a>
+<nav class="site-nav">
+    <div class="nav-inner">
+        <a class="brand" href="index.php">Task &amp; Event Manager</a>
+        <div class="nav-links">
+            <a class="<?= $active === 'index' ? 'active' : '' ?>" href="index.php">Records</a>
+            <a class="<?= $active === 'create' ? 'active' : '' ?>" href="create.php">Add New</a>
         </div>
     </div>
 </nav>
