@@ -10,12 +10,12 @@ CREATE TABLE task (
     start_time TIME,
     end_time TIME,
     status TEXT NOT NULL DEFAULT 'not_started' CHECK (status IN ('not_started', 'in_progress', 'done')),
-    priority TEXT NOT NULL DEFAULT 'medium' CHECK (priority IN ('low', 'medium', 'high')
+    priority TEXT NOT NULL DEFAULT 'medium' CHECK (priority IN ('low', 'medium', 'high')),
     category_id INTEGER,
     location TEXT,
     reminder_min INTEGER,
-    repeat_rule TEXT NOT NULL DEFAUL 'none' CHECK repeat_rule IN ('none', 'daily', 'weekly', 'monthly')),
-    created_at DATETIME DEFGAULT CURRENT_TIMESTAMP,
+    repeat_rule TEXT NOT NULL DEFAULT 'none' CHECK (repeat_rule IN ('none', 'daily', 'weekly', 'monthly')),
+    created_at DATETIME DEFAULT CURRENT_TIMESTAMP,
     FOREIGN KEY (category_id) REFERENCES category(categoryID)
 )
 
