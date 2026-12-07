@@ -8,7 +8,7 @@ CREATE TABLE categories (
 
 -- 2. Tasks and events in one table
 CREATE TABLE tasks (
-    id           INTEGER PRIMARY KEY AUTOINCREMENT,
+    id           INTEGER PRIMARY KEY AUTO_INCREMENT,
     title        TEXT NOT NULL,
     description  TEXT,
     type         TEXT NOT NULL DEFAULT 'task'
