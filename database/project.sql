@@ -3,7 +3,7 @@ CREATE DATABASE IF NOT EXISTS task_event_manager
 
 USE task_event_manager;
 
-CREATE TABLE tasks_events (
+CREATE TABLE IF NOT EXISTS tasks_events (
   id          INT UNSIGNED NOT NULL AUTO_INCREMENT,
   title       VARCHAR(100) NOT NULL,
   category    ENUM('Task','Event','Meeting','Deadline') NOT NULL DEFAULT 'Task',
