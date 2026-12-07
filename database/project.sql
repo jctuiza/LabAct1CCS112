@@ -2,7 +2,7 @@
 
 -- 1. Categories (Work, School, Personal, etc.)
 CREATE TABLE categories (
-    id    INTEGER PRIMARY KEY AUTOINCREMENT,
+    id    INTEGER PRIMARY KEY AUTO_INCREMENT,
     name  TEXT NOT NULL UNIQUE
 );
 
