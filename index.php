@@ -46,25 +46,3 @@ UI AND FEEDBACK
 
 Scope: Only CREATE and READ are included. UPDATE and DELETE are
 reserved for the next laboratory exercise.
-
-
-4. DATABASE STRUCTURE
----------------------------------------------------------------------
-Table: tasks_events
-
-  Field         Type                                  Notes
-  -----------   -----------------------------------   ------------------
-  id            INT UNSIGNED                          Primary key, auto-increment
-  title         VARCHAR(100)                          Required
-  category      ENUM(Task, Event, Meeting, Deadline)  Required
-  event_date    DATE                                  Required
-  event_time    TIME                                  Optional
-  location      VARCHAR(100)                          Optional
-  priority      ENUM(Low, Medium, High)               Required
-  description   TEXT                                  Optional
-  status        ENUM(Pending, In Progress, Completed) Required
-  created_at    TIMESTAMP                             Default: current time
-
-
-5. PROJECT STRUCTURE
--------------------------------------------
