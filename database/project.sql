@@ -1,4 +1,6 @@
 -- Simple Task & Event Manager (SQLite syntax)
+CREATE DATABASE IF NOT EXISTS task_event_manager;
+USE task_event_manager;
 
 -- 1. Categories (Work, School, Personal, etc.)
 CREATE TABLE categories (
